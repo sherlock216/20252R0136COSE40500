@@ -1,0 +1,6 @@
+Text	Sentiment	Score
+I love using AI to solve problems!	POSITIVE	1.00
+This is the worst experience ever.	NEGATIVE	1.00
+The movie was okay, not great but not bad either.	POSITIVE	0.99
+Absolutely fantastic service!	POSITIVE	1.00
+I am not happy with the results.	NEGATIVE	1.00
