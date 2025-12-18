@@ -22,3 +22,9 @@ example_texts = [
 	"I am not happy with the results."
 ]
 
+scores = []
+labels = []
+for t in example_texts:
+	r = result if t == text else classifier(t)
+	scores.append(r[0]['score'] if r[0]['label'] == 'POSITIVE' else -r[0]['score'])
+	labels.append(t[:30] + ("..." if len(t) > 30 else ""))
