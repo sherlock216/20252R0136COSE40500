@@ -28,3 +28,10 @@ for t in example_texts:
 	r = result if t == text else classifier(t)
 	scores.append(r[0]['score'] if r[0]['label'] == 'POSITIVE' else -r[0]['score'])
 	labels.append(t[:30] + ("..." if len(t) > 30 else ""))
+
+plt.figure(figsize=(8, 4))
+plt.barh(labels, scores, color=['green' if s > 0 else 'red' for s in scores])
+plt.xlabel('Sentiment Score (positive/negative)')
+plt.title('Sentiment Analysis of Example Texts')
+plt.tight_layout()
+plt.show()
