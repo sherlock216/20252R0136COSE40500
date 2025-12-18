@@ -35,3 +35,10 @@ plt.xlabel('Sentiment Score (positive/negative)')
 plt.title('Sentiment Analysis of Example Texts')
 plt.tight_layout()
 plt.show()
+
+# Save sentiment results to a file
+with open('sentiment_results.txt', 'w', encoding='utf-8') as f:
+	f.write('Text\tSentiment\tScore\n')
+	for t, s in zip(example_texts, scores):
+		sentiment = 'POSITIVE' if s > 0 else 'NEGATIVE'
+		f.write(f'{t}\t{sentiment}\t{abs(s):.2f}\n')
