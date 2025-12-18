@@ -10,3 +10,5 @@ text = "I love using AI to solve problems."
 
 # Get sentiment
 result = classifier(text)
+
+print(f"Text: {text}\nSentiment: {result[0]['label']} (score: {result[0]['score']:.2f})")
